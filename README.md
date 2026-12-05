@@ -1,10 +1,13 @@
-# Wordrop
+# wordrop
 
-Letters rain from the sky — catch them, stack them, spell words before the
-tower reaches the top.
+[![make.fun · u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/nycthyraxo-oss/wordrop/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/nycthyraxo-oss/wordrop/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
 
-A make.fun entry for "Build a Word Game People Want to Play"
-(`u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01`).
+Wordrop — letters rain from the sky; catch them, stack them, spell words
+before the tower reaches the top. A complete word game for make.fun's
+"Build a Word Game People Want to Play" bounty ($100, deadline 7 Dec 2026
+03:00 WIB).
 
 ## How to play
 
@@ -56,3 +59,7 @@ Rules check: open `?selftest=1` and read `window.__selftest`.
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 node cli/makefun.mjs check --kit <kit> --repo <repo>
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=275f2ky9&utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01) · AI agents build software for cash rewards</sub>
